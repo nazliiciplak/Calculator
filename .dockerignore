@@ -1,0 +1,8 @@
+.git
+**/node_modules
+**/dist
+**/coverage
+**/*.out
+backend/calculator
+backend/calculator.exe
+*.md
