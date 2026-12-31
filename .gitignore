@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+*.out
+backend/calculator
+backend/calculator.exe
+*.log
+.DS_Store
+.env*
+backend/coverage.html
